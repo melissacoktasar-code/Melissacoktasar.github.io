@@ -36,8 +36,7 @@ Technologies utilisées :
 
 ##𝗲𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲𝟭 (2026)
 
-Projet réalisée en HTML et CSS.
-Je l'ai crée pour améliorer mes competences en HTML.
+Projet réalisé en HTML et CSS dans le but de développer mes compétences en intégration web et en conception de pages web.
 
 Contenu :
 - Page d'accueil
