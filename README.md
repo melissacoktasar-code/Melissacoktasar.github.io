@@ -1,11 +1,13 @@
 # Melissacoktasar.github.io
 # Mes projets BUT Informatique
+# Chaque projet réalisé est accompagné de l'année indiquée entre parenthèses.
 
-Ce dépôt contient plusieurs projets réalisés durant ma première année de BUT Informatique.
+Ce dépôt contient plusieurs projets réalisés durant mes années de BUT Informatique.
 
-## SAE_HTML
+## SAE_HTML (2026)
 
 Projet réalisé en HTML et CSS.
+C'est un projet en équipe à rendre au professeur.
 
 Contenu :
 - Page d'accueil
@@ -17,7 +19,7 @@ Technologies utilisées :
 - HTML
 - CSS
 
-## Rendu_C
+## Rendu_C (2026)
 
 Projet réalisé en langage C.
 
@@ -29,6 +31,22 @@ Fonctionnalités :
 
 Technologies utilisées :
 - Langage C
+
+
+##𝗲𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲𝟭 (2026)
+
+Projet réalisée en HTML et CSS.
+Je l'ai crée pour améliorer mes competences en HTML.
+
+Contenu :
+- Page d'accueil
+- Plusieurs parties du projet
+- Mise en page CSS
+- Images et illustrations
+
+Technologies utilisées :
+- HTML
+- CSS
 
 ## Auteur
 
