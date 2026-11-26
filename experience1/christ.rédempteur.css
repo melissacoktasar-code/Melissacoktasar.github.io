@@ -1,0 +1,22 @@
+
+figure{
+    color:#8A4E1E;
+    font-family:cursive;
+}
+figcaption{
+    margin-right:100px;
+    text-align:left;
+    margin-left:-30px;
+}
+img{
+    margin-left:-33px;
+}
+.section13 > h1{
+    font-family: cursive;
+    color: #8A4E1E;
+    text-decoration:underline;
+}
+.section13 > p{
+    font-family:cursive;
+    background-color: #F2C591;
+}

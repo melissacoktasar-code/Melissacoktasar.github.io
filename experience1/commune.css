@@ -1,0 +1,41 @@
+body{
+    background-color: #FFDBBA;
+}
+nav{
+    background-color: #855008;
+}
+nav > a{
+    color: #FFDBBA;
+    font-family: cursive;
+    text-decoration: none;
+    margin-right: 30px;
+}
+nav > a:hover{
+    color : #F2C591;
+}
+.section11 > h1{
+    font-family: cursive;
+    color: #8A4E1E;
+    text-decoration:underline;
+}
+.section11 > p {
+    font-family:cursive;
+    background-color: #F2C591;
+}
+.section12 > h1{
+    font-family: cursive;
+    color: #8A4E1E;
+    text-decoration:underline;
+}
+.section12 > p{
+    font-family:cursive;
+    background-color: #F2C591;
+}
+img{
+    border: 5px solid saddlebrown;
+}
+
+.but1{
+    font-family: cursive;
+    background-color: tan;
+}
