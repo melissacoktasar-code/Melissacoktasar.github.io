@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="index.css" rel="stylesheet">
+    <title>Carte Cadeau</title>
+</head>
+<body>
+<div id ="accueil">
+
+<h1>Carte d'anniversaire</h1>
+
+<pre>
+    Bienvenue ! N'oubliez pas de faire plaisir à vos proches en leur
+    créant une jolie carte d'anniversaire personnalisée. Pour générer
+    votre carte, veuillez saisir ci-dessous le prénom, le nom et la
+    date de naissance de la personne concernée.
+</pre>
+</div>
+
+<form id="form"  class="form">
+    <label>Prénom: </label>
+    <input type="text" name="prenom" id="prenom">
+
+    <br><br>
+
+    <label>Nom: </label>
+    <input type="text" name="nom" id="nom">
+
+    <br><br>
+
+    <label>Date de naissance: </label>
+    <input type="date" name="date" id="date">
+
+    <br><br>
+    <button type="button" class="button" onclick="creerCarte()"> Appuyer pour voir le carte cadeau </button>
+</form>
+
+<div id="carte" style="display:none;">
+    <h2 id="message"></h2>
+    <figure>
+        <img class="image" src="happy_birtdhay/happy_birthday.jpg" height="230" width="520"/>
+    </figure>
+
+</div>
+
+<footer>
+
+
+</footer>
+
+  <script src="cartecadeau.js"></script>
+</body>
+</html>
