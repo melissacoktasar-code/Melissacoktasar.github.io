@@ -48,6 +48,20 @@ Technologies utilisées :
 - HTML
 - CSS
 
+##𝗲𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲2 (2026)
+Projet réamlisé en HTML et CSS dans le but de créer un carte cadeau.
+Contenu :
+- Page d'accueil
+- Plusieurs parties du projet
+- Mise en page CSS
+- Une image
+
+  
+Technologies utilisées :
+- HTML
+- CSS
+- JacaScript
+  
 ## Auteur
 
 Melissa Coktasar
