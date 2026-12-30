@@ -1,0 +1,72 @@
+body{
+    background-color: #FFDBBA;
+}
+nav{
+    background-color: #855008;
+}
+nav > a{
+    font-family: cursive;
+    color: #FFDBBA;
+    font-size: medium;
+    text-decoration:none;
+    margin-right: 30px;
+}
+nav > a:hover{
+    color : #F2C591;
+}
+.section1 > h1{
+    text-align: left;
+    font-family: cursive ;
+    color: #8A4E1E;
+    text-decoration:underline;
+}
+.section1 > p{
+    font-family: cursive ;
+    background-color: #F2C591;
+}
+.section2 {
+    font-family: cursive ;
+    color: #8A4E1E;
+    border:3px solid #8A4E1E;
+    border-radius :20px;
+    display:flex;
+    align-items: flex-start;
+    gap:20px;
+}
+.section2 > ol > p{
+    font-family: cursive ;
+    color: #8A4E1E;
+}
+.diva{
+    display:flex;
+    flex-direction:column;
+}
+.diva >ol{
+    margin-top: -5px;
+}
+.diva >p{
+    text-decoration:underline;
+}
+.image0{
+    border: 4px solid saddlebrown;
+    margin-left: 115px;
+    margin-bottom: 5px
+}
+figcaption{
+    font-family:cursive;
+    margin-left: 120px;
+    color: #8A4E1E;
+}
+.section3 > p {
+    font-family: cursive;
+    background-color: #F2C591;
+}
+.section3 > h2{
+    font-family:cursive;
+    color: #8A4E1E;
+    text-decoration:underline;
+}
+.but1{
+   font-family: cursive;
+    background-color: tan;
+}
