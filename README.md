@@ -1,69 +1,69 @@
-# Melissacoktasar.github.io
-# Mes projets BUT Informatique
-# Chaque projet réalisé est accompagné de l'année indiquée entre parenthèses.
+# Mes projets informatiques
 
-Ce dépôt contient plusieurs projets réalisés durant mes années de BUT Informatique.
+Bonjour et bienvenue sur mon GitHub.
 
-## SAE_HTML (2026)
+Je suis Melissa, étudiante en première année de BUT Informatique à l'Université Paris Cité,
+IUT de Paris – Rives de Seine.
 
-Projet réalisé en HTML et CSS.
-C'est un projet en équipe à rendre au professeur.
+Ce dépôt regroupe mes projets universitaires et personnels réalisés dans le cadre de mon apprentissage en informatique.
 
-Contenu :
-- Page d'accueil
-- Plusieurs parties du projet
-- Mise en page CSS
-- Images et illustrations
+## Projets universitaires
 
-Technologies utilisées :
-- HTML
-- CSS
+### SAE_HTML (2026)
 
-## Rendu_C (2026)
+Projet réalisé en équipe dans le cadre de ma formation en BUT Informatique.
 
-Projet réalisé en langage C.
+- Création de pages web.
+- Structuration du contenu en HTML.
+- Mise en forme avec CSS.
+- Intégration d'images.
 
-Fonctionnalités :
-- Gestion de données
+**Technologies :** HTML, CSS
+
+### Rendu_C (2026)
+
+Projet universitaire développé en langage C.
+
 - Utilisation de structures
-- Fonctions et traitements en C
+- Création de fonctions
+- Gestion et traitement de données
 - Manipulation de fichiers
 
-Technologies utilisées :
+**Technologie :** C
+
+## Projets personnels
+
+### Sept Merveilles du Monde (2026)
+
+Création d'un site web consacré aux sept merveilles du monde.
+
+- Structuration des pages en HTML
+- Mise en page avec CSS
+- Intégration de contenus et d'images
+
+**Technologies :** HTML, CSS
+
+### Carte Cadeau (2026)
+
+Création d'une carte cadeau personnalisée sous forme de page web.
+
+- Création d'une page HTML
+- Personnalisation de l'apparence avec CSS
+- Intégration d'une image
+
+**Technologies :** HTML, CSS, JavaScript
+
+### Calculatrice (2026)
+
+Réalisation d'une petite calculatrice en langage C.
+
+**Technologie :** C
+
+## Compétences techniques
+
+- HTML / CSS
+- SQL
 - Langage C
-
-
-
-## Sept Merveilles Du Monde (2026)
-
-Projet réalisé en HTML et CSS dans le but de développer mes compétences en intégration web et en conception de pages web.
-
-Contenu :
-- Page d'accueil
-- Plusieurs parties du projet
-- Mise en page CSS
-- Images et illustrations
-
-Technologies utilisées :
-- HTML
-- CSS
-
-## Carte Cadeau (2026)
-
-Projet réamlisé en HTML et CSS dans le but de créer un carte cadeau.
-Contenu :
-- Page d'accueil
-- Plusieurs parties du projet
-- Mise en page CSS
-- Une image
-
-  
-Technologies utilisées :
-- HTML
-- CSS
-- JacaScript
-  
-## Auteur
-
-Melissa Coktasar
-Étudiante en BUT Informatique
+- JavaScript
+- Git / GitHub
+- Linux
