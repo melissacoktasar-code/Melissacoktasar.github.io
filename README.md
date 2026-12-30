@@ -34,7 +34,7 @@ Technologies utilisées :
 
 
 
-##𝗲𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲𝟭 (2026)
+## Sept Merveilles Du Monde (2026)
 
 Projet réalisé en HTML et CSS dans le but de développer mes compétences en intégration web et en conception de pages web.
 
@@ -48,7 +48,8 @@ Technologies utilisées :
 - HTML
 - CSS
 
-##𝗲𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲2 (2026)
+## Carte Cadeau (2026)
+
 Projet réamlisé en HTML et CSS dans le but de créer un carte cadeau.
 Contenu :
 - Page d'accueil
